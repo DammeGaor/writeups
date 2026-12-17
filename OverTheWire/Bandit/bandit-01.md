@@ -19,7 +19,12 @@ Using these credentials, we SSH into the system using this command:
 ```bash
 $ ssh bandit0@bandit.labs.overthewire.org -p 2220
 ```
-![Alt text](images/bandit-01/ssh_into.png)  
-After typing in the password, the machine is ready.  
-![Alt text](images/bandit-01/machine_ready.png) 
+![Alt text](images/bandit-00/ssh_into.png)
 
+After typing in the password, we are successfully connected.
+
+![Alt text](images/bandit-00/machine_ready.png) 
+
+*-- end of level ---*
+
+Proceed to [Level 1](bandit-01.md)
