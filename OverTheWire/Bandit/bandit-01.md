@@ -29,3 +29,8 @@ It is also worth mentioning that this now is a great time to make a note for all
 [Proceed to Level 2](bandit-02.md) 
 
 
+![Alt text](images/bandit-00/machine_ready.png) 
+
+*-- end of level ---*
+
+Proceed to [Level 1](bandit-01.md)
