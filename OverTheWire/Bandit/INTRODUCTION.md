@@ -1,15 +1,11 @@
 # OverTheWire: Bandit Walkthrough
 
-My journey through [OverTheWire](https://overthewire.org/wargames/)'s
-[Bandit](https://overthewire.org/wargames/bandit/) wargame. Across its 34 levels,
-I aim to apply what I learn and get better at writing documentation.
+In this section, I am going to be playing [OverTheWire](https://overthewire.org/wargames/)'s [Bandit](https://overthewire.org/wargames/bandit/) wargame. Spanning across 34 levels, I aim to document my journey while applying my learnings and improving in providing good documentation.
 
 ## About Bandit
 
 > "The **Bandit** wargame **is aimed at absolute beginners**. It will teach the
-> basics needed to be able to play other wargames."
->
-> — OverTheWire
+> basics needed to be able to play other wargames." — OverTheWire
 
 In each level, you find the password that unlocks the next one.
 
@@ -18,10 +14,15 @@ In each level, you find the password that unlocks the next one.
 
 ## Walkthroughs
 
-Each file explains how I solved one level.
+Along with this file, you will see other files with the names:
 
 | Level | Walkthrough |
 |:-----:|-------------|
 | 1 | [bandit-01.md](bandit-01.md) |
 | 2 | [bandit-02.md](bandit-02.md) |
 | 3 | [bandit-03.md](bandit-03.md) |
+and so on...
+
+These files correspond to each of the levels of Bandit and will each provide a walkthrough on how I was able to solve them.
+
+### Goodluck and happy hacking!
