@@ -1,4 +1,4 @@
-# Bandit: Level 0
+# OverTheWire Bandit (Level 0)
 
 In this document, we are going to be solving OverTheWire's Bandit Level 0.
 
@@ -10,14 +10,16 @@ OverTheWire tells us the command that will be useful for this level: **ssh**
 
 ## Walkthrough
 
-In our machine, we follow basic SSH syntax to connect to level 0.  
+In our machine, we follow basic SSH syntax to connect to level 0. This is currently what we know:
 
-This is currently what we know:
-username: **bandit0**
+username: **bandit0**  
 password: **bandit0**
 
-> [Command]
-> ssh bandit0@bandit.labs.overthewire.org -p 2220
-
-![Alt text](images/ssh_into.png) 
+Using these credentials, we SSH into the system using this command:  
+```bash
+$ ssh bandit0@bandit.labs.overthewire.org -p 2220
+```
+![Alt text](images/bandit-01/ssh_into.png)  
+After typing in the password, the machine is ready.  
+![Alt text](images/bandit-01/machine_ready.png) 
 
