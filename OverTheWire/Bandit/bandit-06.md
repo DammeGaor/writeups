@@ -50,7 +50,7 @@ To help us better understand the command, here is the description for each flag.
 |find .| Find the file in this directory |
 | -type f | Ensures that it outputs regular files only|
 | -size 1033c | Chooses only files that are 1033 bytes (c) |
-|! -executable | Only non-executables
+|! -executable | Only non-executables 
 | -exec | Executes the commands after it |
 | ls -h {} | Shows the result in the terminal |
 | + | Terminates the -exec command |
