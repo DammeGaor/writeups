@@ -21,6 +21,6 @@ According to the level, we just have to connect to **localhost**'s port **30000*
 
 There we go! There's the password!
 
-*Congratulations on completing Level 14!*  
-[Proceed to Level 15](bandit-15.md) 
+*Congratulations on completing Level 15!*  
+[Proceed to Level 16](bandit-16.md) 
 
