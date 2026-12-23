@@ -46,6 +46,6 @@ And we are in! Now that we are **bandit14**, let us access the file in **/etc/ba
 
 There we go! There's the password!
 
-*Congratulations on completing Level 13!*  
-[Proceed to Level 14](bandit-14.md) 
+*Congratulations on completing Level 14!*  
+[Proceed to Level 15](bandit-15.md) 
 
