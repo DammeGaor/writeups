@@ -33,5 +33,5 @@ Let us use the ***base64 -d*** command to decode this.
 
 Now we have the password!
 
-*Congratulations on completing Level 10!*  
-[Proceed to Level 11](bandit-11.md) 
+*Congratulations on completing Level 11!*  
+[Proceed to Level 12](bandit-12.md) 
